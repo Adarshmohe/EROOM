@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ERoom About Page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        /* Header */
+        #header {
+            height: 122px;
+            width: 1140px;
+            margin: 0px 166px;
+        }
+
+        #logo {
+            height: 120px;
+            width: 115px;
+            float: left;
+            margin-right: 16px;
+        }
+
+        #logo img {
+            height: 100%;
+            width: 100%;
+        }
+
+        #menu {
+            height: 50px;
+            width: 979px;
+            float: left;
+            margin-top: 25px;
+        }
+
+        #menu ul {
+            margin-left: 49px;
+            display: inline-block;
+        }
+
+        #menu ul li {
+            list-style: none;
+            display: inline-block;
+            padding: 15px 10px;
+        }
+
+        #menu ul li a {
+            letter-spacing: .5px;
+            font-size: 13px;
+            font-weight: 700;
+            color: #41485a;
+            text-decoration: none;
+
+        }
+
+        #call {
+            float: right;
+            margin-left: 240px;
+            font-size: 18px;
+            font-size: 16px;
+            font-weight: 600;
+            margin-top: 25px;
+            color: #fea116;
+        }
+
+        #call span {
+            font-weight: 900;
+            font-size: 20px;
+            margin-left: 3px;
+        }
+
+        /* container */
+        #container {
+            height: 800px;
+            width: 1140px;
+            margin: 30px 166px;
+        }
+
+        #heroHeadings {
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        #sectionHeading {
+            color: #41485a;
+            text-align: center;
+            font-size: 32px;
+            font-weight: 70;
+            padding-bottom: 13px;
+            line-height: 8px;
+            margin: 0;
+        }
+
+        #sectionTitle {
+            text-align: center;
+            color: #fea116;
+            font-size: 13px;
+            font-weight: 30;
+            margin-bottom: 10px;
+            margin-top: 0;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .section-text {
+            height: 700px;
+            width: 45%;
+            border: 1ps solid black;
+            float: left;
+            padding: 0 15px;
+        }
+
+        .section-text h1 {
+            font-weight: 500;
+            line-height: 1.2;
+            color: #000;
+            font-size: 2.5rem;
+        }
+
+        .section-text p {
+            font-size: 14px;
+            font-weight: 500;
+            margin-bottom: 40px;
+            line-height: 28px;
+            letter-spacing: 0.5px;
+        }
+
+        .section-text img {
+            height: 400px;
+            width: 100%;
+        }
+
+        .section-text #button {
+            height: 50px;
+            width: 350px;
+            font-size: 18px;
+            font-weight: 900;
+            color: #fea116;
+            background-color: black;
+            padding: 15px 40px 15px 65px;
+            border-radius: 100px;
+            letter-spacing: 0.3px;
+        }
+
+        #home-section {
+            width: 1500px;
+            height: 450px;
+            background-image: url("images/home.jpg");
+            background-size: cover;
+            padding: 70px 200px;
+        }
+
+        #homeContent {
+            height: 300px;
+            width: 640px;
+            padding: 70px;
+            background-color: rgb(251, 255, 255);
+            border-radius: 7px;
+            box-shadow: 20px 20px 7px  #fea116;
+        }
+
+        #homeContent h4 {
+            font-size: 32px;
+            font-weight: 70;
+            padding-bottom: 10px;
+            line-height: 8px;
+            margin: 0;
+        }
+
+        #homeContent p {
+            width: 90%;
+            font-size: 14px;
+            font-weight: 500;
+            margin: 0;
+            margin-bottom: 25px;
+            line-height: 28px;
+            letter-spacing: 0.7px;
+
+        }
+
+        #homeButton {
+            color: #fff;
+            font-size: 14px;
+            font-weight: 600;
+            padding: 16px 30px;
+            border: 1px solid transparent;
+            border-radius: 5px;
+            background-color: #fea116;
+        }
+        #homeButton:hover {
+            background-color: white;
+            color: #fea116;
+            border: 2px solid #fea116;
+        }
+
+        #footer {
+            width: 1500px;
+            height: 500px;
+           background-image: url("images/footer.png");
+           height:100%;
+           width:100%;
+           background-size: cover;
+           padding: 60px 0px 30px 0px;
+            box-sizing: border-box;
+            color: whitesmoke
+        }
+
+        #footer-content {
+            height: 410px;
+            width: 1140px;
+            margin: 0 199px;
+        }
+
+        #footer-Part1 {
+            height: 142px;
+            width: 100%;
+            margin-bottom: 24px;
+        }
+
+        #footer-Part1 div {
+            float: left;
+            height: 100%;
+            width: 33%;
+            padding: 0px 15px;
+        }
+
+        #footer-Part1 div img {
+            height: 100%;
+            width: 40%
+        }
+
+        #footer-description {
+            color: #fff;
+            font-size: 17px;
+            font-weight: 500;
+            margin-top: 0;
+            margin-bottom: 25px;
+            line-height: 28px;
+        }
+
+        .footerIcon {
+            color: #ffffff;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            margin-top: 0;
+        }
+        .footerIcon i {
+            color: #fea116;
+            margin-right:5px;
+        }
+
+        #footer-Part2 {
+            height: 220px;
+            width: 100%;
+        }
+
+        .footer-list {
+            height: 100%;
+            width: 20%;
+            float: left;
+            margin: 0;
+        }
+
+        .footer-list h4 {
+            margin: 0;
+            color: #fff;
+            font-size: 15px;
+            font-weight: 600;
+            margin-bottom: 25px;
+        }
+
+        .footer-list li {
+            color: #f8f9fe;
+            font-size: 13px;
+            font-weight: 600;
+            padding: 0 0 10px 20px;
+            letter-spacing: 0.5px;
+        }
+        .footer-list li:hover {
+            color:#fea116;
+            cursor: pointer;
+        }
+
+        #footer-social {
+            width: 30%;
+            height: 100%;
+            float: left;
+        }
+
+        #footer-social h4 {
+            margin-bottom: 25px;
+            margin: 0;
+            color: #fff;
+            font-size: 15px;
+            font-weight: 600;
+            margin-bottom: 25px;
+        }
+        .socialimg {
+            height:50px;
+            width:90px;
+            float: left;
+            padding:5px;
+            margin:12px 0px 0px 15px;
+        }
+        .socialimg  a img {
+            height:40px;
+            width:40px;
+        }
+        /* Google play image */ 
+        #gp img{
+            height:100px;
+            width:250px;
+            padding: 0 15px;
+        }
+     
+        #footer-Part3 {
+            height: 20px;
+            width: 100%;
+            color:white;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header start here. -->
+    <div id="header">
+        <div id="logo">
+            <img src="images/SmallSquareLogoJpg.jpg" alt="logo">
+        </div>
+        <div id="menu">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="owner.html">Owner-G</a></li>
+                <li><a href="owner.html">Broke-G</a></li>
+                <li><a href="rent.html">Rent</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="about.html">FAQ</a></li>
+            </ul>
+            <div id="call">
+                <span><i class="fa-solid fa-phone-flip"></i></span>
+                <span>9294508145</span>
+            </div>
+        </div>
+
+        <!-- header end here. -->
+    </div>
+
+    <!-- content-section -->
+    <div id="container">
+        <div class="heroHeadings">
+            <p id="sectionHeading">About Us</p>
+            <h4 id="sectionTitle">
+                Welcome to Onlineroomrent <br>
+                book rental from home
+            </h4>
+        </div>
+
+        <div class="section-text">
+            <h1>For Customer</h1>
+
+            <p>We are providing online rental services to find Room, Hostel, PG, and Flat booking services online
+                without any hassel, our objective is to provide hassel free service and save your time. just register
+                and provide your preferences, we will suggest you room, according to your choice, based on location,
+                room type, etc.
+            </p>
+
+            <h1>For Room Owner/Broker</h1>
+            <p>
+                Property owners/Broker can post your room easily with us. we will provide the genuine customer as a
+                tenant for your flat, hostel, PG, or room. We provide a complete dashboard for you where you can easily
+                view your room, booking, and tenant information from dashboard page. You can also import soft copies of
+                agreement paper, tenant identity documents in your dashboard with full security.
+            </p>
+            <p>
+                We have verified each property listing and make sure that these are genuine owners or brokers. all
+                listed property is secure, reliable, and contains the right information.
+            </p>
+
+            <div id="button"><i class="fa-solid fa-phone-flip"></i>
+                Call at:- +919294508145
+            </div>
+        </div>
+        <div class="section-text">
+            <img src="images/hero.jpg" alt="home">
+            <p>We have provided best options to the customer, customer can view the room, hostel, pg and flat after 100%
+                satisfcation they pay only 20% brokerage amount to us.</p>
+
+        </div>
+    </div>
+    <!-- Section end here. -->
+
+    <!-- booking Section -->
+    <div id="home-section">
+        <div id="homeContent">
+            <h4>Book room from home.</h4>
+            <p>We are providing room in your budget ,save Your TIME and MONEY. Connect With Us .</p>
+            <button id="homeButton">Contact Us</button>
+        </div>
+    </div>
+    <!-- bokking-section end here. -->
+
+    <!-- fotter start here. -->
+    <div id="footer">
+        <div id="footer-content">
+            <div id="footer-Part1">
+                <div><img src="images/SmallSquareLogoJpg.jpg" alt="logo" title="eroom"></div>
+                <div>
+                    <p id="footer-description">Book your accommodation, without any brokerage amount !!!</p>
+                </div>
+                <div>
+                    <p class="footerIcon"><i class="fa-solid fa-envelope"></i>info@onlinerommrent.in</p>
+                    <p class="footerIcon"><i class="fa-solid fa-phone-flip" ></i> 0731-4994662, +919294508145</p>
+                </div>
+            </div>
+            <div id="footer-Part2">
+                <ul class="footer-list">
+                    <h4>Find</h4>
+                    <li>Apartment</li>
+                    <li>Room</li>
+                    <li>House</li>
+                    <li>Hostel</li>
+                    <li>PG</li>
+                </ul>
+                <ul class="footer-list">
+                    <h4>Find</h4>
+                    <li>Apartment</li>
+                    <li>Room</li>
+                    <li>House</li>
+                    <li>Hostel</li>
+                    <li>PG</li>
+                </ul>
+                <div id="footer-social">
+                    <h4>Social Link</h4>
+                    <div class="socialimg">
+                        <a href="" target="_main"><img src="images/fb.png" alt="facebook"  title="EROOMRENT"></a>
+                    </div>
+                    <div class="socialimg">
+                        <a href="" target="_main"><img src="images/insta.png" alt="facebook"  title="EROOMRENT"></a>
+                    </div>
+                    <div class="socialimg">
+                        <a href="" target="_main"><img src="images/youtube.png" alt="facebook"  title="EROOMRENT"></a>
+                    </div>
+                    <div class="socialimg">
+                        <a href="" target="_main"><img src="images/twitter.png" alt="facebook"  title="EROOMRENT"></a>
+                    </div>
+                    <div class="socialimg">
+                        <a href="" target="_main"><img src="images/blogger.png" alt="facebook"  title="EROOMRENT"></a>
+                    </div>
+
+                </div>
+                <div id="footer-social">
+                    <h4>Download OnlineRoomRent Mobile App</h4>
+                    <a href="" target="_main" id="gp">
+                        <img src="images/gp.png" alt="google-play"  title="EROOMRENT">
+                    </a>
+
+                </div>
+            </div>
+            <div id="footer-Part3">
+              © 2021-24 All rights reserved by OnlineroomRent developed by
+                    Kangaroo Software PVT LTD.
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
